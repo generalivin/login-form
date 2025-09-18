@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\change-password.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:change-password.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\assets\\css\\animate.min.css||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assets\\css\\animate.min.css||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\login.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:login.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\js\\exporting.js||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin\\js\\exporting.js||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\checklogin.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin\\checklogin.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\header.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin\\header.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\database\\crm_db.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:database\\crm_db.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\bootstrap.min.css||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin\\bootstrap.min.css||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\change-password.php||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:admin\\change-password.php||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\scss\\one-page-wonder.scss||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:scss\\one-page-wonder.scss||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "header.php",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\header.php",
+              "RelativeDocumentMoniker": "admin\\header.php",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\header.php",
+              "RelativeToolTip": "admin\\header.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T20:37:15.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "checklogin.php",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\checklogin.php",
+              "RelativeDocumentMoniker": "admin\\checklogin.php",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\checklogin.php",
+              "RelativeToolTip": "admin\\checklogin.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T18:02:56.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "exporting.js",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\js\\exporting.js",
+              "RelativeDocumentMoniker": "admin\\js\\exporting.js",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\js\\exporting.js",
+              "RelativeToolTip": "admin\\js\\exporting.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-09T18:02:36.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "login.php",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\login.php",
+              "RelativeDocumentMoniker": "login.php",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\login.php",
+              "RelativeToolTip": "login.php",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T18:02:11.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "animate.min.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\assets\\css\\animate.min.css",
+              "RelativeDocumentMoniker": "assets\\css\\animate.min.css",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\assets\\css\\animate.min.css",
+              "RelativeToolTip": "assets\\css\\animate.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-09T18:01:49.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "change-password.php",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\change-password.php",
+              "RelativeDocumentMoniker": "change-password.php",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\change-password.php",
+              "RelativeToolTip": "change-password.php",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAKMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T17:57:24.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "one-page-wonder.scss",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\scss\\one-page-wonder.scss",
+              "RelativeDocumentMoniker": "scss\\one-page-wonder.scss",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\scss\\one-page-wonder.scss",
+              "RelativeToolTip": "scss\\one-page-wonder.scss",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T17:57:14.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "crm_db.sql",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\database\\crm_db.sql",
+              "RelativeDocumentMoniker": "database\\crm_db.sql",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\database\\crm_db.sql",
+              "RelativeToolTip": "database\\crm_db.sql",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-09T17:42:09.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "change-password.php",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\change-password.php",
+              "RelativeDocumentMoniker": "admin\\change-password.php",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\change-password.php",
+              "RelativeToolTip": "admin\\change-password.php",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-09T17:41:27.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "bootstrap.min.css",
+              "DocumentMoniker": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\bootstrap.min.css",
+              "RelativeDocumentMoniker": "admin\\bootstrap.min.css",
+              "ToolTip": "C:\\Users\\HP\\Documents\\CRMS[1]\\CRMS\\admin\\bootstrap.min.css",
+              "RelativeToolTip": "admin\\bootstrap.min.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-09T17:41:09.411Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
